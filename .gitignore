@@ -1,0 +1,10 @@
+.vscode/launch.json
+.vscode/my.code-snippets
+
+build
+
+*.o
+*.so
+*.a
+*.lib
+*.dSYM
